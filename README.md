@@ -20,3 +20,5 @@ MySQL,PostgreSQL, MongoDB, SQLite, OpenSearch, DBF, ArcadeDB
 
 **Stack Digital**   
 Docker, Supabase, Power BI, Apache Spark, Azure DevOps, AWS, Git, Vercel, CI/CD
+
+[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com?user=santiagoborjaromero&theme=dark&locale=es)](https://git.io/streak-stats)
