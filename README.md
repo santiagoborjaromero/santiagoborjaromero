@@ -1,16 +1,22 @@
-## Hi there 👋
 
-<!--
-**santiagoborjaromero/santiagoborjaromero** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Santiago Borja Romero
 
-Here are some ideas to get you started:
+Soy un desarrollador de software con más de 30 años de experiencia en la industria tecnológica, a partir de 1993. Amplia trayectoria en el desarrollo full stack utilizando tecnologías como Angular, Ionic, Kotlin, Node.js, GoLang, Python, PHP, C Sharp, Android, Visual Basic .NET y 6.0, y Visual FoxPro 9.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santiagoborjaromero/)
+
+
+## 🛠 Skills
+**Lenguajes**   
+JavaScript, TypeScript, Python, Go, Kotlin, Flutter, PHP, C Sharp, Java   
+
+**Frameworks**   
+Angular, NodeJs, Ionic, Django, Fast, Api, Laravel, VS.NET
+
+**Bases de Datos**  
+MySQL,PostgreSQL, MongoDB, SQLite, OpenSearch, DBF, ArcadeDB
+
+
+**Stack Digital**   
+Docker, Supabase, Power BI, Apache Spark, Azure DevOps, AWS, Git, Vercel, CI/CD
